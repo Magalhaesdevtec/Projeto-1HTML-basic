@@ -14,10 +14,4 @@ Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-
   
   # Estrutura Básica
   A estrutura básica de um HTML (tags doctype, html, head, title, body).
-    </p>
-    <p><i>
-        Este texto está em formato italico
-    </i>.</p>
-    <p>Podemos Modificar o contéudo</p>
-</body>
-</HTML>
+    
