@@ -23,6 +23,9 @@ Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-
     
     <p> 
         Está é uma página html simples
+
+  # Estrutura Básica
+  A estrutura básica de um HTML (tags doctype, html, head, title, body).
     </p>
     <p><i>
         Este texto está em formato italico
