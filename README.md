@@ -11,19 +11,7 @@ Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-
 // Link: https://github.com/Magalhaesdevtec/Projeto-1HTML-basic/blob/main/README.md
 # Funcionamento
 "- Apresenta uma página simples em html, desenvolvido para mostrar habilidades técnicas.
-# Código fonte
-
-<!DOCTYPE html>
-<HTML>
-    <head>
-        <title>Uma página simples</title>
-    </head>
-    <body>
-     <h1> Bem-Vindo a minha página simples  </h1>
-    
-    <p> 
-        Está é uma página html simples
-
+  
   # Estrutura Básica
   A estrutura básica de um HTML (tags doctype, html, head, title, body).
     </p>
