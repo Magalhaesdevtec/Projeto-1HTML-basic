@@ -12,6 +12,23 @@ Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-
 # Funcionamento
 "- Apresenta uma página simples em html, desenvolvido para mostrar habilidades técnicas.
 # Código fonte
-
+<!DOCTYPE html>
+<HTML>
+    <head>
+        <title>Uma página simples</title>
+    </head>
+    <body>
+     <h1>Bem-Vindo a minha página simples
+        Sou um Estudante de ADS pela Faculdade Estácio de Sá  </h1>
+    
+    <p> 
+        Está é uma página html simples
+    </p>
+    <p><i>
+        Este texto está em formato italico
+    </i>.</p>
+    <p>Podemos Modificar o contéudo</p>
+</body>
+</HTML>
 
 
