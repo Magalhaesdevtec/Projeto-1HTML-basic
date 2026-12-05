@@ -16,7 +16,7 @@ Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-
   A estrutura básica de um HTML (tags doctype, html, head, title, body).
   
   # Código Fonte
-  <!DOCTYPE html>
+  '''<!DOCTYPE html>
 <HTML>
     <head>
         <title>Uma página simples</title>
