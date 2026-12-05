@@ -1,2 +1,8 @@
 # Projeto-1HTML-basic
-Desenvolvendo Habilidades em Linguagem de Programação HTML5
+Desenvolvendo Habilidades em Linguagem de Programação
+# Olá sou o GUILHERME MAGALHAES DA SILVA!
+Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-end / Back-end / Dados]
+##
+## Tecnologias Utilizadas
+"_" Linguagens: JAVASCRIPT, C, PYTHON, CSS, HTML
+"_" Ferramentas: VS Code / GitHub
