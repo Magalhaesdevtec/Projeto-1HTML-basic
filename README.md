@@ -6,3 +6,5 @@ Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-
 ## Tecnologias Utilizadas
 "_" Linguagens: JAVASCRIPT, C, PYTHON, CSS, HTML
 "_" Ferramentas: VS Code / GitHub
+# Projeto:
+// Link:
