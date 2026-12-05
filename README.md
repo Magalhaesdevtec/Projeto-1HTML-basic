@@ -6,12 +6,12 @@ Sou estudante em (ADS) ANALISE E DENSENVOLVIMENTO DE SISTEMAS, focado em [Front-
 ## Tecnologias Utilizadas
 "_" Linguagens: JAVASCRIPT, C, PYTHON, CSS, HTML
 "_" Ferramentas: VS Code / GitHub
-# Projeto:
+# Projeto
 // Projeto-1HTML-Basic 
 // Link: https://github.com/Magalhaesdevtec/Projeto-1HTML-basic/blob/main/README.md
 # Funcionamento
 "- Apresenta uma página simples em html, desenvolvido para mostrar habilidades técnicas.
-# Código
+# Código fonte
 
 
 
